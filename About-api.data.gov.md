@@ -1,5 +1,3 @@
-# About api.data.gov
-
 [api.data.gov](http://api.data.gov/) is a free API management service for federal agencies. Our aim is to make it easier for you to release and manage your APIs.
 
 ## How It Works
