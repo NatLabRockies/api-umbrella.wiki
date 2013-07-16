@@ -9,7 +9,7 @@ api.data.gov acts as a layer above your existing APIs. It transparently adds  ex
 - **Focus on the APIs:** You're freed from worrying about things like API keys, rate limiting, and gathering usage stats, so you can focus on building the next great API.
 
 ## Features
-
+![features of api.data.gov](http://farm4.staticflickr.com/3680/9302707420_dbc7c2c437_o.png)
 ### API Keys
 
 We'll handle API keys for you:
@@ -31,8 +31,10 @@ We'll track all the traffic to your API and give you tools to easily analyze it:
 ### Documentation
 
 We can help with publishing documentation for your API:
-
 - **Hosted or linked:** We can host the documentation of your API, or, if you already have your own developer portal, we can simply link to it.
+
+![join the api.data.gov federated api network!](http://farm6.staticflickr.com/5515/9299911959_bdc195fb56_o.png)
+
 - **One stop shop:** As more agencies add APIs to api.data.gov, users will be able to discover and explore more government APIs all at one destination.
 
 ### Rate Limiting
