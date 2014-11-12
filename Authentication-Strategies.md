@@ -9,6 +9,8 @@ auth_strategies:
         - persona
 ```
 
+The omniauth library, used by API Umbrella, supports many more [authentication strategies](https://github.com/intridea/omniauth/wiki/List-of-Strategies).
+
 ## Specifics
 Each authentication strategy has specific considerations.
 
