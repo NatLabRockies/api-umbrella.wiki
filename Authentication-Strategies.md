@@ -20,6 +20,14 @@ The Github authentication strategy needs the following information:
 * client_id
 * client_secret
 
+To set up the Google authentication strategy:
+
+1. Review and follow the [Github API Basics of Authentication](https://developer.github.com/guides/basics-of-authentication/)
+1. The **Homepage URL** should be: <your-domain.com>
+1. The **Authorization callback URL** on the Github OAuth Application Settings should be: (See [issue #46](https://github.com/NREL/api-umbrella/issues/46))
+1. Add your `client_id` and `client_secret` to the **api-umbrella.yml**
+1. Restart API Umbrella
+
 ### Google
 
 The Google authentication strategy needs the following information:
