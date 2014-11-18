@@ -3,7 +3,7 @@
 To login to the API Umbrella admin, the following authentication strategies are enabled by default:
 
 - [GitHub](https://developer.github.com/v3/oauth/)
-- Google
+- [Google](https://developers.google.com/accounts/docs/OAuth2Login)
 - [Mozilla Persona](https://login.persona.org/about)
 
 In addition, API Umbrella ships with the following optional authentication strategies that can be enabled:
