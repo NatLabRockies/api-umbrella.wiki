@@ -71,6 +71,7 @@ To set up the Google authentication strategy:
 
 1. Review and follow the [Google OAuth for Login documentation](https://developers.google.com/accounts/docs/OAuth2Login#appsetup)
 1. Login to the [Google API Console](https://code.google.com/apis/console).
+1. Navigate to **APIs & auth** > **APIs** and make sure the **Contacts API** and the **Google+ API** are turned on.
 1. Navigate to **APIs & auth** > **Credentials** and under the **OAuth** section click **Create new Client ID**.
 1. The **Application Type** should be: **Web application**.
 1. The **Authorized Javascript Origins** should be: `https://yourdomain.com` (use the domain where API Umbrella is deployed)
