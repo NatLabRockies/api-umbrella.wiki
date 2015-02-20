@@ -1,7 +1,9 @@
 The intent of this page is to start to describe what a production deployment of API Umbrella looks like.
 
-It consists of three types of nodes:
-* **api-umbrella-router** (including a gatekeeper and optionally a static website and/or admin portal)
+![Deployment Diagram](https://raw.githubusercontent.com/darylrobbins/api-umbrella/deployment/website/images/docs/deployment.png)
+
+A production deployment consists of three types of nodes:
+* **API Umbrella Router** (including a gatekeeper and optionally a static website and/or admin portal)
 * **MongoDB nodes** for storing configuration and operational data
 * **ElasticSearch nodes** for gathering usage analytics
 
