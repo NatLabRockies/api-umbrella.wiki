@@ -7,6 +7,8 @@ It consists of three types of nodes:
 
 The embedded MongoDB and ElasticSearch servers included in the all-in-one package should not be used in a production deployment. Instead, these two services should each be configured independently according to their respective best practices.
 
+*(Are we recommending the all-in-one package for setting up the router in a production deploy?)*
+
 The `/etc/api-umbrella/api-umbrella.yml` configuration file for the router nodes should look something like the following:
 
     services:
