@@ -20,9 +20,9 @@ The Router is the core of the API Umbrella deployment. In production, there shou
 In the current architecture, there are a lot of moving parts that make up the router:
 
 * Various Nginx listeners
-** Offering routing between gatekeeper and admin web interface
-** Load balancing across internal gatekeeper listeners
-** Configurable external load balancing across API backends
+ * Offering routing between gatekeeper and admin web interface
+ * Load balancing across internal gatekeeper listeners
+ * Configurable external load balancing across API backends
 * Gatekeeper nodejs server, which enforces API usage policy
 * Redis data store, which temporarily stores local data to minimize network calls for each request
 * Varnish cache for caching API results
