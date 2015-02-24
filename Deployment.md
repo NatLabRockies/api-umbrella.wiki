@@ -52,6 +52,12 @@ You will need a hardware or software load balancer for distributing and failing 
 
 ## Web Portal
 
+This represents a Ruby on Rails admin application, which may be co-located on the router nodes or deployed to its own dedicated set of servers. It is represented by the `web` service in the api-umbrella.yml config file.
+
 ## General Database (MongoDB)
 
-## Log Database
+This is the primary persistence store for API Umbrella. It stores all configuration, rules, and usage information for the purposes of enforcing usage policies. In production, you will want to deploy MongoDB to a 3-node replica set, at a minimum (which is resilient to the failure of a single node).
+
+## Log Database (ElasticSearch)
+
+The log database records the actual usage information for the API, which is used to present analytics in the web application. In a production install, you would also need at least 3 ElasticSearch nodes to be resilient to a single-node failure.
