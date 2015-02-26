@@ -49,9 +49,10 @@ The `/etc/api-umbrella/api-umbrella.yml` configuration file for the router nodes
         - "http://<server2>:<port2>"
         ...
 
-* The *services* indicate which components should be running on this machine.
+* The *services* list indicate which components should be running on this machine.
 * The *initial_superusers* are the email addresses of the users who will be granted admin privileges in the admin console.
 * The *workers* for *nginx* and *gatekeeper* indicate how many worker threads to spool up for processing requests. These two values should always match up and should correspond to the number of CPU cores on the machine that you're deploying to. (default value is 4)
+* The *mongodb* and *elasticsearch* configuration point to the general db and log db servers, respectively.
 
 ### Load Balancing
 
