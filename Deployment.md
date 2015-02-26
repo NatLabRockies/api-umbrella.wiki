@@ -1,4 +1,4 @@
-**(NOTE: This is a work in process)**
+**(NOTE: This is a work in progress)**
 
 The intent of this page is to start to describe what a production deployment of API Umbrella looks like.
 
@@ -33,11 +33,14 @@ The `/etc/api-umbrella/api-umbrella.yml` configuration file for the router nodes
 
     services:
       - router
-      - web
     web:
       admin:
         initial_superusers:
           - <insert email of admin here>
+    gatekeeper:
+      workers: <number of CPU cores>
+    nginx:
+      workers: <number of CPU cores>
     mongodb:
       url: "mongodb://<user>:<password>@<host1>:<port1>,<host2>:<port2>[,...]/<database>"
     elasticsearch:
@@ -45,6 +48,10 @@ The `/etc/api-umbrella/api-umbrella.yml` configuration file for the router nodes
         - "http://<server1>:<port1>"
         - "http://<server2>:<port2>"
         ...
+
+* The *services* indicate which components should be running on this machine.
+* The *initial_superusers* are the email addresses of the users who will be granted admin privileges in the admin console.
+* The *workers* for *nginx* and *gatekeeper* indicate how many worker threads to spool up for processing requests. These two values should always match up and should correspond to the number of CPU cores on the machine that you're deploying to. (default value is 4)
 
 ### Load Balancing
 
