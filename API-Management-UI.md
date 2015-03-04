@@ -2,9 +2,9 @@ This document describes possible improvements for the API Management User Interf
 
 User Story
 -------------
-As an API designer
-I would like a unified interface to manage many aspects of my API design
-So that I can easily have an overview of the API components
+As an API designer    
+I would like a unified interface to manage many aspects of my API design    
+So that I can easily have an overview of the API components    
 
 Example project(s)
 ------------------------
