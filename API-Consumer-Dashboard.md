@@ -17,3 +17,7 @@ The dashboard can include any number of elements, such as:
   * Quick reference for API usage
   * Examples
   * Sandbox
+
+Wireframes
+----------
+Please place wireframe mock-ups in this section.
