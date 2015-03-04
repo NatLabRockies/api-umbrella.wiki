@@ -1,5 +1,9 @@
 This document describes possible improvements for the API Management User Interface.
 
+Discussion
+----------
+There is a [related issue](https://github.com/NREL/api-umbrella/issues/115) where this idea can be discussed.
+
 User Story
 -------------
 As an API designer    
