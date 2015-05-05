@@ -8,7 +8,9 @@ To login to the API Umbrella admin, the following authentication strategies are 
 
 In addition, API Umbrella ships with the following optional authentication strategies that can be enabled:
 
+- [CAS](https://github.com/dlindahl/omniauth-cas)
 - [Facebook](https://developers.facebook.com/docs/reference/dialogs/oauth/)
+- [LDAP](https://github.com/intridea/omniauth-ldap)
 - [MAX.gov](https://max.gov)
 - [MyUSA](https://my.usa.gov)
 
@@ -19,9 +21,11 @@ web:
   admin:
     auth_strategies:
       enabled:
+        - cas
         - facebook
         - github
         - google
+        - ldap
         - max.gov
         - myusa
         - persona
@@ -87,3 +91,31 @@ To set up the Google authentication strategy:
           client_secret: YOUR_CLIENT_SECRET_HERE
   ```
 1. Restart API Umbrella
+
+### LDAP
+
+The LDAP authentication strategy requires the options documented by [omniauth-ldap](https://github.com/intridea/omniauth-ldap). The hash of options can be configured in the `api-umbrella.yml` file like:
+
+```yaml
+web:
+  admin:
+    auth_strategies:
+      ldap:
+        options:
+          host: 10.101.10.1
+          port: 389
+          base: dc=intridea, dc=com
+```
+
+### CAS
+
+The CAS authentication strategy requires the options documented by [omniauth-cas](https://github.com/dlindahl/omniauth-cas). The hash of options can be configured in the `api-umbrella.yml` file like:
+
+```yaml
+web:
+  admin:
+    auth_strategies:
+      cas:
+        options:
+          host: example.org
+```
