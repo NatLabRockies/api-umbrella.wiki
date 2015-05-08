@@ -5,7 +5,7 @@ Developers and project managers may decide to integrate custom code and/or exten
 The API Umbrella Web project has a REST API, allowing access to core features.
 
 ### API Umbrella Gatekeeper
-The API Umbrella Gatekeeper is built using Node.js. It may be possible to extend the functionality using connect middleware.
+The API Umbrella Gatekeeper is built using Node.js. It may be possible to extend the functionality using [connect middleware](https://github.com/senchalabs/connect).
 
 ### API Umbrella Redis database
 Configuration settings are ultimately stored in the Redis database, after being processed by the API Umbrella Gatekeeper. It may be possible to write custom code that interacts directly with the Redis database.
