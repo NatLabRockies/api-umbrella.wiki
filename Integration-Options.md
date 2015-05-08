@@ -2,7 +2,7 @@ Developers and project managers may decide to integrate custom code and/or exten
 
 ## Strategies
 ### API Umbrella Web API
-The API Umbrella Web project has a REST API, allowing access to core features.
+The API Umbrella Web project has a [REST API](http://apiumbrella.io/docs/admin-api/), allowing access to core features.
 
 ### API Umbrella Gatekeeper
 The API Umbrella Gatekeeper is built using Node.js. It may be possible to extend the functionality using [connect middleware](https://github.com/senchalabs/connect).
