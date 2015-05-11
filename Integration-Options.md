@@ -2,7 +2,7 @@ Developers and project managers may decide to integrate custom code and/or exten
 
 ## Strategies
 ### API Umbrella Web API
-The API Umbrella Web project has a [REST API](http://apiumbrella.io/docs/admin-api/), allowing access to core features. The REST API, being versioned, is relatively stable, and should be a first consideration an integration option.
+The API Umbrella Web project has a [REST API](http://apiumbrella.io/docs/admin-api/), allowing access to core features. The REST API, being versioned, is relatively stable, and may be a first consideration as an integration option.
 
 #### Considerations
 * Stable, versioned API
