@@ -16,8 +16,8 @@ The API Umbrella Gatekeeper is built using Node.js. It may be possible to extend
 * Connect middleware
 * Web API uses Gatekeeper to run configuration, etc
 
-### API Umbrella Redis database
-Configuration settings are ultimately stored in the Redis database, after being processed by the API Umbrella Gatekeeper. It may be possible to write custom code that interacts directly with the Redis database.
+### API Umbrella Mongo database
+Configuration settings are ultimately stored in the Mongo database, after being processed by the API Umbrella Router. It may be possible to write custom code that interacts directly with the Mongo database.
 
 #### Considerations
-* Configurations end up in database, so may be able to write them via other means than Gatekeeper
+* Configurations end up in database, so may be able to write them via other means than Router
