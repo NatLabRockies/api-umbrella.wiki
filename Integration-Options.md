@@ -11,7 +11,7 @@ The API Umbrella Web project has a [REST API](http://apiumbrella.io/docs/admin-a
 ### API Umbrella Gatekeeper
 The API Umbrella Gatekeeper is built using Node.js. It may be possible to extend the functionality using [connect middleware](https://github.com/senchalabs/connect).
 
-### Considerations
+#### Considerations
 * Written in JavaScript
 * Connect middleware
 * Web API uses Gatekeeper to run configuration, etc
